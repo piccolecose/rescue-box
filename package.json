@@ -11,8 +11,9 @@
   },
   "scripts": {
     "start": "node index.js",
-    "lint": "oxlint --deny-warnings index.js",
-    "format:check": "prettier --check ."
+    "lint": "oxlint --deny-warnings index.js test",
+    "format:check": "prettier --check .",
+    "test": "node --test --experimental-test-coverage --test-coverage-exclude='test/**'"
   },
   "dependencies": {
     "@octokit/rest": "^22.0.1",
